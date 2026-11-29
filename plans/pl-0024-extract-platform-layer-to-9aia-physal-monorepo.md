@@ -1,7 +1,7 @@
 +++
 id = "PL-024"
 title = "Extract platform layer to 9aia/physal monorepo"
-status = "open"
+status = "cancelled"
 created = "2026-11-29"
 priority = "high"
 labels = ["architecture", "platform"]
